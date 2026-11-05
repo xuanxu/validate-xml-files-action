@@ -1,19 +1,28 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    mini_portile2 (2.8.6)
-    nokogiri (1.16.4)
+    mini_portile2 (2.8.9)
+    nokogiri (1.16.8)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
     ojxv (1.2.0)
       nokogiri (~> 1.16.4)
-    racc (1.7.3)
+    racc (1.8.1)
 
 PLATFORMS
+  arm64-darwin-27
   ruby
+  x86_64-linux
 
 DEPENDENCIES
   ojxv
 
+CHECKSUMS
+  bundler (4.0.23) sha256=407ba8a1d928f412847f819aa5f8b6aef7c59fb51feb517112af8a165487287b
+  mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
+  nokogiri (1.16.8) sha256=dece4bf9a663b2d6b6e874716297ad414c95be694656972d54049bd088f752a1
+  ojxv (1.2.0) sha256=217dd2be37753b101544c04bc57b52eb22f30378b84c69397d3e81bd210ec632
+  racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
+
 BUNDLED WITH
-   2.5.10
+  4.0.23
